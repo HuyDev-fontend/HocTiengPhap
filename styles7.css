@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f6f8fb;
+  color: #2c2c2c;
+  line-height: 1.7;
+}
+
+/* ===== TIÊU ĐỀ ===== */
+.title {
+  text-align: center;
+  margin: 40px auto 20px;
+  font-size: 28px;
+  font-weight: bold;
+  color: #1f3c88;
+  letter-spacing: 1px;
+}
+
+/* ===== ĐOẠN VĂN ===== */
+p {
+  max-width: 900px;
+  margin: 15px auto;
+  padding: 0 20px;
+  font-size: 16px;
+}
+
+/* ===== ĐOẠN GIỚI THIỆU ===== */
+p b i {
+  color: #444;
+}
+
+/* ===== DANH SÁCH LINK ===== */
+p a {
+  display: inline-block;
+  margin: 6px 0;
+  color: #1f6ae1;
+  text-decoration: none;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+p a:hover {
+  color: #0b3ea8;
+  text-decoration: underline;
+  transform: translateX(4px);
+}
+
+/* ===== KHỐI LINK NHÌN GỌN HƠN ===== */
+p:nth-of-type(2) {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 20px 30px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+/* ===== GHI CHÚ CUỐI TRANG ===== */
+.note {
+  margin: 50px auto 40px;
+  padding: 20px 25px;
+  max-width: 900px;
+  background: #eef3ff;
+  border-left: 6px solid #1f3c88;
+  font-size: 14px;
+  font-weight: bold;
+  color: #1f3c88;
+  letter-spacing: 0.5px;
+  border-radius: 8px;
+}
+
+/* ===== RESPONSIVE NHẸ ===== */
+@media (max-width: 600px) {
+  .title {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 15px;
+  }
+}

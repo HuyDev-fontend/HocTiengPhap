@@ -1,0 +1,118 @@
+/* ================== RESET & NỀN ================== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", "Roboto", Arial, sans-serif;
+  background: linear-gradient(135deg, #f4f6fb, #e9ecf5);
+  color: #222;
+  line-height: 1.75;
+}
+
+/* ================== KHUNG TRANG ================== */
+body {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 40px 35px;
+  background-color: #ffffff;
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.08);
+  border-radius: 14px;
+}
+
+/* ================== TIÊU ĐỀ CHÍNH ================== */
+h1.title {
+  text-align: center;
+  font-size: 2.35rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #1f3a5f;
+  margin-bottom: 30px;
+  padding-bottom: 12px;
+  border-bottom: 3px solid #dbe3f0;
+}
+
+/* ================== ĐOẠN VĂN ================== */
+p {
+  font-size: 1.05rem;
+  margin-bottom: 22px;
+  text-align: justify;
+}
+
+/* ================== TIÊU ĐỀ TRONG BÀI ================== */
+p b ins {
+  font-size: 1.15rem;
+  color: #003566;
+  text-decoration: none;
+  border-left: 5px solid #3a86ff;
+  padding-left: 10px;
+  display: inline-block;
+  margin-bottom: 8px;
+}
+
+/* ================== NHẤN MẠNH ================== */
+p b {
+  color: #1f3a5f;
+}
+
+p i {
+  color: #555;
+}
+
+/* ================== LINK ================== */
+a {
+  color: #3a86ff;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+a:hover {
+  text-decoration: underline;
+  color: #1d5fd3;
+}
+
+/* ================== HÌNH ẢNH ================== */
+img {
+  display: block;
+  margin: 30px auto;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hiệu ứng nhẹ khi rê chuột */
+img:hover {
+  transform: scale(1.02);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* ================== KHỐI KẾT LUẬN ================== */
+p:last-of-type {
+  background: #f0f4ff;
+  padding: 20px 22px;
+  border-left: 6px solid #3a86ff;
+  border-radius: 10px;
+  font-size: 1.05rem;
+}
+
+/* ================== RESPONSIVE ================== */
+@media (max-width: 700px) {
+  body {
+    padding: 20px;
+  }
+
+  h1.title {
+    font-size: 1.9rem;
+  }
+
+  p {
+    font-size: 1rem;
+  }
+
+  img {
+    width: 100%;
+    height: auto;
+  }
+}

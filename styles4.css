@@ -1,0 +1,33 @@
+h1 {
+  color: blue;
+  border-style: outset;
+  border-width: 5px;
+  padding: 5px;
+  border-width: 3px;
+  border-right-width: 13px;
+  border-right-color: skyblue;
+}
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f5f7fb;
+  color: #222;
+  line-height: 1.7;
+}
+
+p {
+  background: #ffffff;
+  padding: 20px 24px;
+  margin-bottom: 25px;
+  border-left: 5px solid #004aad;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+}
+
+b ins {
+  color: #b30000;
+  font-size: 17px;
+}
+
+b {
+  color: #003366;
+}

@@ -1,0 +1,81 @@
+/* ===== RESET CƠ BẢN ===== */
+* {
+  box-sizing: border-box;
+}
+
+/* ===== NỀN + FONT CHUNG ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f3f5f8;
+  color: #222;
+  line-height: 1.75;
+}
+
+/* ===== KHUNG TRANG ===== */
+body {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 35px 40px;
+  background-color: #ffffff;
+}
+
+/* ===== TIÊU ĐỀ CHÍNH ===== */
+h1.title {
+  text-align: center;
+  font-size: 2.3rem;
+  color: #1a2a6c;
+  margin-bottom: 30px;
+  letter-spacing: 1px;
+}
+
+/* ===== ĐOẠN VĂN ===== */
+p {
+  font-size: 1.05rem;
+  margin-bottom: 25px;
+  text-align: justify;
+}
+
+/* ===== TIÊU ĐỀ MỤC (I, II, III...) ===== */
+p b {
+  font-size: 1.15rem;
+  color: #b30000;
+}
+
+/* ===== MỤC CÓ <ins> (NGUYÊN ÂM, PHỤ ÂM...) ===== */
+b ins {
+  text-decoration: none;
+  border-bottom: 2px solid #b30000;
+  padding-bottom: 2px;
+}
+
+/* ===== CÁC DÒNG PHÁT ÂM ===== */
+p br {
+  margin-bottom: 6px;
+}
+
+/* ===== ĐOẠN KẾT LUẬN IN ĐẬM ===== */
+p b i {
+  color: #0b5ed7;
+  font-size: 1.05rem;
+}
+
+/* ===== HÌNH ẢNH (KHÔNG CHỈNH KÍCH THƯỚC) ===== */
+img {
+  display: block;
+  margin: 25px auto;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== RESPONSIVE NHẸ ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 20px;
+  }
+
+  h1.title {
+    font-size: 1.8rem;
+  }
+}

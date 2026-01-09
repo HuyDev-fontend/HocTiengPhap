@@ -1,0 +1,60 @@
+/* ===== CÀI ĐẶT CHUNG ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background-color: #f4f6f9;
+  color: #222;
+  line-height: 1.8;
+  padding: 30px;
+}
+
+/* ===== ĐOẠN VĂN ===== */
+p {
+  background-color: #ffffff;
+  padding: 16px 18px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+  font-size: 16px;
+}
+
+/* ===== TIÊU ĐỀ MỤC (b + ins) ===== */
+p b ins {
+  color: #b30000;
+  font-size: 17px;
+  text-decoration-thickness: 2px;
+}
+
+/* ===== CHỮ IN ĐẬM ===== */
+p b {
+  color: #1f2a44;
+}
+
+/* ===== KHUNG NHẤN MẠNH CHO VÍ DỤ ===== */
+p:has(b:contains("Ví dụ")) {
+  border-left: 5px solid #4a90e2;
+  background-color: #f8fbff;
+}
+
+/* ===== KHUNG NHẤN MẠNH CHO GIẢI THÍCH ===== */
+p:has(b:contains("Giải thích")) {
+  border-left: 5px solid #2ecc71;
+  background-color: #f7fff9;
+}
+
+/* ===== DÒNG SO SÁNH / GHI NHỚ ===== */
+p:has(ins):last-of-type {
+  border-left: 5px solid #f39c12;
+  background-color: #fffaf3;
+}
+
+/* ===== RESPONSIVE NHẸ ===== */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+
+  p {
+    font-size: 15px;
+    padding: 14px;
+  }
+}
